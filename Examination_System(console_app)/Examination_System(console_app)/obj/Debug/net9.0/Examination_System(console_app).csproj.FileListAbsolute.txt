@@ -1,0 +1,14 @@
+E:\vs\Examination_System(console_app)\Examination_System(console_app)\bin\Debug\net9.0\Examination_System(console_app).exe
+E:\vs\Examination_System(console_app)\Examination_System(console_app)\bin\Debug\net9.0\Examination_System(console_app).deps.json
+E:\vs\Examination_System(console_app)\Examination_System(console_app)\bin\Debug\net9.0\Examination_System(console_app).runtimeconfig.json
+E:\vs\Examination_System(console_app)\Examination_System(console_app)\bin\Debug\net9.0\Examination_System(console_app).dll
+E:\vs\Examination_System(console_app)\Examination_System(console_app)\bin\Debug\net9.0\Examination_System(console_app).pdb
+E:\vs\Examination_System(console_app)\Examination_System(console_app)\obj\Debug\net9.0\Examination_System(console_app).GeneratedMSBuildEditorConfig.editorconfig
+E:\vs\Examination_System(console_app)\Examination_System(console_app)\obj\Debug\net9.0\Examination_System(console_app).AssemblyInfoInputs.cache
+E:\vs\Examination_System(console_app)\Examination_System(console_app)\obj\Debug\net9.0\Examination_System(console_app).AssemblyInfo.cs
+E:\vs\Examination_System(console_app)\Examination_System(console_app)\obj\Debug\net9.0\Examination_System(console_app).csproj.CoreCompileInputs.cache
+E:\vs\Examination_System(console_app)\Examination_System(console_app)\obj\Debug\net9.0\Examination_System(console_app).dll
+E:\vs\Examination_System(console_app)\Examination_System(console_app)\obj\Debug\net9.0\refint\Examination_System(console_app).dll
+E:\vs\Examination_System(console_app)\Examination_System(console_app)\obj\Debug\net9.0\Examination_System(console_app).pdb
+E:\vs\Examination_System(console_app)\Examination_System(console_app)\obj\Debug\net9.0\Examination_System(console_app).genruntimeconfig.cache
+E:\vs\Examination_System(console_app)\Examination_System(console_app)\obj\Debug\net9.0\ref\Examination_System(console_app).dll
